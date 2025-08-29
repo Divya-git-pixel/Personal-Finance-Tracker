@@ -1,0 +1,45 @@
+# Ignore Python cache and environment files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Microsoft Office temporary files
+~$*
+
+# Ignore screenshots and images (optional, remove if you want to keep these tracked)
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Ignore document files (optional, remove if you want to keep these tracked)
+*.docx
+
+# Ignore environment files
+.env
+
+# Ignore logs
+*.log
+
+# Ignore backup files
+*.bak
+
+# Ignore other common files
+*.swp
+*.swo
+
+# Uncomment below if you use virtual environments
+# venv/
+# .env/
